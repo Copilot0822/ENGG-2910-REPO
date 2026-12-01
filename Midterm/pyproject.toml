@@ -1,0 +1,25 @@
+[project]
+name = "midterm"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Copilot0822", email = "123857131+Copilot0822@users.noreply.github.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "matplot>=0.1.9",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.3",
+    "pandas>=3.1.0",
+    "pillow>=12.3.0",
+    "scipy>=1.18.1",
+    "sympy>=1.14.0",
+]
+
+[project.scripts]
+midterm = "midterm:main"
+
+[build-system]
+requires = ["uv_build>=0.12.15,<0.13.0"]
+build-backend = "uv_build"

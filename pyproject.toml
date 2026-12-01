@@ -11,6 +11,8 @@ dependencies = [
     "matplotlib>=3.11.2",
     "numpy>=2.5.3",
     "sympy>=1.14.0",
+    "torch>=2.15.0",
+    "torchvision>=0.29.2",
 ]
 
 [project.scripts]
@@ -19,3 +21,9 @@ engg-2910-repo = "engg_2910_repo:main"
 [build-system]
 requires = ["uv_build>=0.12.15,<0.13.0"]
 build-backend = "uv_build"
+
+[tool.uv.workspace]
+members = [
+    "assignment4",
+    "Midterm",
+]
